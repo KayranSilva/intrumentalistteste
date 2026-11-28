@@ -1,0 +1,12 @@
+{
+  "name": "the-instrumentalist-x",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.json && node --test \"tests/*.test.js\""
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
